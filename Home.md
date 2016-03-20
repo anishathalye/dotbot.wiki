@@ -5,3 +5,4 @@ So far, we have:
 * [[FAQ]]
 * [[Tips and Tricks]]
 * [[List of Plugins]]
+* [[List of Dotbot Users]]
