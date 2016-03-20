@@ -4,3 +4,4 @@ So far, we have:
 
 * [[FAQ]]
 * [[Tips and Tricks]]
+* [[List of Plugins]]
