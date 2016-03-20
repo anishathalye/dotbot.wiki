@@ -129,6 +129,7 @@ The list is in alphabetical order.
 * [andras-tim/dotfiles](https://github.com/andras-tim/dotfiles)
 * [andresilveira/dotfiles](https://github.com/andresilveira/dotfiles)
 * [andrewcchen/dotfiles](https://github.com/andrewcchen/dotfiles)
+* [anishathalye/dotfiles](https://github.com/anishathalye/dotfiles)
 * [anoryx/dotfiles](https://github.com/anoryx/dotfiles)
 * [antaflos/dotfiles](https://github.com/antaflos/dotfiles)
 * [antonbilbaeno/dotfiles](https://github.com/antonbilbaeno/dotfiles)
