@@ -1,0 +1,2 @@
+**How can I have different groups of tasks for different hosts with different configurations?**
+See [here](https://github.com/anishathalye/dotbot/pull/11#issuecomment-73082152) for information on using machine-specific configs.
