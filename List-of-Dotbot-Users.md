@@ -60,6 +60,7 @@ The list is in alphabetical order.
 * [MonicaG/dotfiles](https://github.com/MonicaG/dotfiles)
 * [MrBri/dotfiles](https://github.com/MrBri/dotfiles)
 * [MrFroop/dot-files](https://github.com/MrFroop/dot-files)
+* [mstrzele/dotfiles](https://github.com/mstrzele/dotfiles)
 * [MyChaOS87/dotfiles](https://github.com/MyChaOS87/dotfiles)
 * [NathanielHill/dotfiles](https://github.com/NathanielHill/dotfiles)
 * [Neavend/dotfiles](https://github.com/Neavend/dotfiles)
