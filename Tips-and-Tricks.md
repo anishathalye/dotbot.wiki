@@ -4,6 +4,8 @@ See [here](https://github.com/anishathalye/dotbot/pull/11#issuecomment-73082152)
 
 ## Automatically install or update dotfiles when ssh'ing into a remote machine (or: let my dotfiles follow me)
 
+Original inspiration: http://klaig.blogspot.co.at/2013/04/make-your-dotfiles-follow-you.html
+
 In your local `~/.ssh/config`:
 
 ```
