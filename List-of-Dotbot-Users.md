@@ -16,6 +16,7 @@ The list is in alphabetical order.
 * [BenjaminCottyn/dotfiles](https://github.com/BenjaminCottyn/dotfiles)
 * [BinaryTENSHi/dotfiles](https://github.com/BinaryTENSHi/dotfiles)
 * [BobWhitelock/dotfiles](https://github.com/BobWhitelock/dotfiles)
+* [calebeby/dotfiles](https://github.com/calebeby/dotfiles)
 * [CKing/dotfiles](https://github.com/CKing/dotfiles)
 * [ChrisPWill/dotfiles](https://github.com/ChrisPWill/dotfiles)
 * [CraigGardener/dotfiles](https://github.com/CraigGardener/dotfiles)
