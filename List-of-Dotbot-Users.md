@@ -16,6 +16,7 @@ The list is in alphabetical order.
 * [Arlefreak/dotfiles](https://github.com/Arlefreak/dotfiles)
 * [ArthurN/dotfiles](https://github.com/ArthurN/dotfiles)
 * [Azd325/dotfiles](https://github.com/Azd325/dotfiles)
+* [Babasbot/dotfiles](https://github.com/babasbot/dotfiles)
 * [BenjaminCottyn/dotfiles](https://github.com/BenjaminCottyn/dotfiles)
 * [BinaryTENSHi/dotfiles](https://github.com/BinaryTENSHi/dotfiles)
 * [BobWhitelock/dotfiles](https://github.com/BobWhitelock/dotfiles)
