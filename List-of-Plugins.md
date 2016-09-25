@@ -4,3 +4,4 @@
 |--------|-------------|
 | [apt-get](https://github.com/rubenvereecken/dotbot-apt-get) | Install and upgrade apt-get packages |
 | [brew](https://github.com/d12frosted/dotbot-brew) | Install brew and caskroom packages |
+| [yaourt](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with yaourt (Arch) |
