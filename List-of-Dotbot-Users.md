@@ -70,6 +70,7 @@ The list is in alphabetical order.
 * [Lucas1993/dotfiles](https://github.com/Lucas1993/dotfiles)
 * [MaikuMori/dotfiles](https://github.com/MaikuMori/dotfiles)
 * [MannyKayy/dotfiles](https://github.com/MannyKayy/dotfiles)
+* [Matthewjberger/dotfiles](https://github.com/matthewjberger/dotfiles)
 * [MaxSt/dotfiles](https://github.com/MaxSt/dotfiles)
 * [MaxwellBo/.dotfiles](https://github.com/MaxwellBo/.dotfiles)
 * [MaxwellBo/dotfiles](https://github.com/MaxwellBo/dotfiles)
