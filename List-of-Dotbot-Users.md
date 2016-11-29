@@ -67,6 +67,7 @@ The list is in alphabetical order.
 * [JohnRiv/dotfiles](https://github.com/JohnRiv/dotfiles)
 * [JonWoolwine/dotfiles](https://github.com/JonWoolwine/dotfiles)
 * [JonnatasCabral/dotfiles](https://github.com/JonnatasCabral/dotfiles)
+* [joshuarubin/dotfiles](https://github.com/joshuarubin/dotfiles)
 * [Karunamon/dotfiles](https://github.com/Karunamon/dotfiles)
 * [Kasuko/dotfiles](https://github.com/Kasuko/dotfiles)
 * [Kecksdose/MyDotFiles](https://github.com/Kecksdose/MyDotFiles)
