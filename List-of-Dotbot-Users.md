@@ -949,7 +949,6 @@ The list is in alphabetical order.
 * [sunnyrjuneja/notebook](https://github.com/sunnyrjuneja/notebook)
 * [svametcalf/dotfiles](https://github.com/svametcalf/dotfiles)
 * [svizzari/dotfiles-v2](https://github.com/svizzari/dotfiles-v2)
-* [swalladge/dotfiles](https://github.com/swalladge/dotfiles)
 * [swapagarwal/dotfiles](https://github.com/swapagarwal/dotfiles)
 * [swichers/dotfiles](https://github.com/swichers/dotfiles)
 * [swparr/dotfiles](https://github.com/swparr/dotfiles)
