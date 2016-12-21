@@ -892,6 +892,7 @@ The list is in alphabetical order.
 * [seanorama/dotfiles](https://github.com/seanorama/dotfiles)
 * [seanwash/dotfiles](https://github.com/seanwash/dotfiles)
 * [seemethere/dotfiles](https://github.com/seemethere/dotfiles)
+* [sepehr/dotfiles](https://github.com/sepehr/dotfiles)
 * [sergeyhush/dotfiles](https://github.com/sergeyhush/dotfiles)
 * [setheclark/dotfiles](https://github.com/setheclark/dotfiles)
 * [sez11a/dotfiles](https://github.com/sez11a/dotfiles)
