@@ -8,6 +8,7 @@ The list is in alphabetical order.
 * [1heart/dotfiles](https://github.com/1heart/dotfiles)
 * [3wille/dotfiles_desktop](https://github.com/3wille/dotfiles_desktop)
 * [4ndr345/dotfiles](https://github.com/4ndr345/dotfiles)
+* [4U6U57/dotfiles](https://github.com/4U6U57/dotfiles)
 * [5G6LqN/dotfiles](https://github.com/5G6LqN/dotfiles)
 * [ABorgna/dots](https://github.com/ABorgna/dots)
 * [AaronFoley/dotfiles](https://github.com/AaronFoley/dotfiles)
