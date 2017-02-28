@@ -449,6 +449,7 @@ The list is in alphabetical order.
 * [eburcat/dotfiles](https://github.com/eburcat/dotfiles)
 * [edbury/dotfiles](https://github.com/edbury/dotfiles)
 * [eddiezane/.dotfiles](https://github.com/eddiezane/.dotfiles)
+* [eddiezane/dotfiles](https://github.com/eddiezane/dotfiles)
 * [edgard/dotfiles](https://github.com/edgard/dotfiles)
 * [eemece2/dotfiles](https://github.com/eemece2/dotfiles)
 * [egorhm/dotfiles](https://github.com/egorhm/dotfiles)
