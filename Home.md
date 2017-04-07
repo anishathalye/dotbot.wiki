@@ -4,5 +4,5 @@ So far, we have:
 
 * [[Changelog]]
 * [[Tips and Tricks]]
-* [[List of Plugins]]
-* [[List of Dotbot Users]]
+* [[Plugins]]
+* [[Users]]
