@@ -1,3 +1,8 @@
+Note: this changelog only lists feature additions, not bugfixes. For details on
+those, see the Git history.
+
+* v1.11.0
+    * Add force option to `clean` to remove all broken symlinks
 * v1.10.0
     * Update `link` to support shorthand syntax for links
 * v1.9.0
