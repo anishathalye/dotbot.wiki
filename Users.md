@@ -15,6 +15,7 @@ The list is in alphabetical order.
 * [AmetAlvirde/dotfiles](https://github.com/AmetAlvirde/dotfiles)
 * [Anson2048/dotfiles](https://github.com/Anson2048/dotfiles)
 * [AntonHakansson/dotfiles](https://github.com/AntonHakansson/dotfiles)
+* [AquiGorka/dotfiles](https://github.com/AquiGorka/dotfiles)
 * [Arkanayan/dotfiles](https://github.com/Arkanayan/dotfiles)
 * [Arlefreak/dotfiles](https://github.com/Arlefreak/dotfiles)
 * [ArthurN/dotfiles](https://github.com/ArthurN/dotfiles)
