@@ -1079,6 +1079,7 @@ The list is in alphabetical order.
 * [smacleod/dotfiles](https://github.com/smacleod/dotfiles)
 * [smithbr/dotfiles](https://github.com/smithbr/dotfiles)
 * [smokie45/dotfiles](https://github.com/smokie45/dotfiles)
+* [sobolevn/dotfiles](https://github.com/sobolevn/dotfiles)
 * [sodajay/dotfiles](https://github.com/sodajay/dotfiles)
 * [solak/dotfiles](https://github.com/solak/dotfiles)
 * [somebears/.dotfiles](https://github.com/somebears/.dotfiles)
