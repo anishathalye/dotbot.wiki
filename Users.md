@@ -979,6 +979,7 @@ The list is in alphabetical order.
 * [puer/dotfiles](https://github.com/puer/dotfiles)
 * [pvdvreede/dotfiles](https://github.com/pvdvreede/dotfiles)
 * [pwarrington0/dotfiles](https://github.com/pwarrington0/dotfiles)
+* [qobilidop/dotfiles](https://github.com/qobilidop/dotfiles)
 * [quamilek/dotfiles](https://github.com/quamilek/dotfiles)
 * [qubidt/.dotfiles](https://github.com/qubidt/.dotfiles)
 * [qubidt/dotfiles_old](https://github.com/qubidt/dotfiles_old)
