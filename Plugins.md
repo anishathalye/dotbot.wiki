@@ -3,6 +3,7 @@
 | Plugin | Description |
 |--------|-------------|
 | [apt-get](https://github.com/rubenvereecken/dotbot-apt-get) | Install and upgrade apt-get packages |
+| [asdf](https://github.com/sobolevn/dotbot-asdf) | Install asdf plugins |
 | [brew](https://github.com/d12frosted/dotbot-brew) | Install brew and caskroom packages |
 | [brewfile](https://github.com/sobolevn/dotbot-brewfile) | Install brew dependencies, bundle style |
 | [yaourt](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with yaourt (Arch) |
