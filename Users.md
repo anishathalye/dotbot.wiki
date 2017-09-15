@@ -94,6 +94,7 @@ The list is in alphabetical order.
 * [Lknechtli/dotfiles](https://github.com/Lknechtli/dotfiles)
 * [LuSimeon/dotfiles](https://github.com/LuSimeon/dotfiles)
 * [Lucas1993/dotfiles](https://github.com/Lucas1993/dotfiles)
+* [magicmonty/dotfiles_dotbot](https://github.com/magicmonty/dotfiles_dotbot)
 * [MaikuMori/dotfiles](https://github.com/MaikuMori/dotfiles)
 * [MannyKayy/dotfiles](https://github.com/MannyKayy/dotfiles)
 * [Matthew-Goldberg/dotfiles](https://github.com/Matthew-Goldberg/dotfiles)
