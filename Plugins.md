@@ -16,3 +16,4 @@
 | [eopkg](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with eopkg (Solus) |
 | [aptget](https://github.com/dein0s/dotbot_plugin_aptget) | Install and upgrade apt-get packages (with some love to ```apt``` python module) |
 | [yum](https://gitlab.com/flyingchipmunk/dotbot-yum) | Install and update yum packages |
+| [go](https://github.com/delicb/dotbot-golang) | Install and update GoLang packages |
