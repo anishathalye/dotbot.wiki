@@ -6,3 +6,4 @@ So far, we have:
 * [[Tips and Tricks]]
 * [[Plugins]]
 * [[Users]]
+* [[Troubleshooting]]
