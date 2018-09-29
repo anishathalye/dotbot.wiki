@@ -1251,3 +1251,4 @@ The list is in alphabetical order.
 * [zrho/dotfiles](https://github.com/zrho/dotfiles)
 * [zurotzu/DotFiles](https://github.com/zurotzu/DotFiles)
 * [zzazang/dotfiles](https://github.com/zzazang/dotfiles)
+* [shivapoudel/dotfiles](https://github.com/shivapoudel/dotfiles)
