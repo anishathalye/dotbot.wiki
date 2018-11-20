@@ -1,6 +1,6 @@
 This is a list of Dotbot users who've made their repositories public on GitHub.
 The list may be incomplete (it was compiled by performing a search on GitHub
-using `"DOTBOT_DIR"`).
+using `"DOTBOT_DIR"`). Currently, the list is pretty out-of-date as well.
 
 The list is in alphabetical order.
 
