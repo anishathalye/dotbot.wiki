@@ -17,3 +17,4 @@
 | [aptget](https://github.com/dein0s/dotbot_plugin_aptget) | Install and upgrade apt-get packages (with some love to ```apt``` python module) |
 | [yum](https://gitlab.com/flyingchipmunk/dotbot-yum) | Install and update yum packages |
 | [go](https://github.com/delicb/dotbot-golang) | Install and update GoLang packages |
+| [vscode](https://github.com/hujianxin/dotbot-vscode) | Install, Uninstall, Sync extensions of Visual Studio Code |
