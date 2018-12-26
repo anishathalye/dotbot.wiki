@@ -103,6 +103,7 @@ and single configurations with
 ```
 
 If you have any open questions or something is unclear, you can try to take a look at a dotfile repository that uses this setup:
+* [shivapoudel/dotfiles](https://github.com/shivapoudel/dotfiles)
 * [vbrandl/dotfiles](https://github.com/vbrandl/dotfiles)
 * [vsund/dotfiles](https://github.com/vsund/dotfiles)
 * [magicmonty/dotfiles_dotbot](https://github.com/magicmonty/dotfiles_dotbot)
