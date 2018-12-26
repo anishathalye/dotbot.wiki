@@ -54,10 +54,12 @@ cd "${BASE_DIR}"
 git submodule update --init --recursive --remote
 
 while IFS= read -r config; do
-    CONFIGS+=" ${config}"
+	CONFIGS+=" ${config}"
 done < "${META_DIR}/${PROFILES_DIR}/$1"
 
 shift
+
+echo ${CONFIGS}
 
 for config in ${CONFIGS} ${@}; do
 	echo -e "\nConfigure $config"
