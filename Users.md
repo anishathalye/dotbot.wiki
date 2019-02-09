@@ -338,6 +338,7 @@ The list is in alphabetical order.
 * [celkins/dotfiles](https://github.com/celkins/dotfiles)
 * [celynwalters/.dotfiles](https://github.com/celynwalters/.dotfiles)
 * [cenalulu/.dotfiles](https://github.com/cenalulu/.dotfiles)
+* [cgnorthcutt/dotfiles](https://github.com/cgnorthcutt/dotfiles)
 * [chadian/dotfiles](https://github.com/chadian/dotfiles)
 * [chapmanb/dotfiles](https://github.com/chapmanb/dotfiles)
 * [charlesvardeman/dotfiles](https://github.com/charlesvardeman/dotfiles)
