@@ -6,7 +6,7 @@ The list is in alphabetical order.
 
 * [0xelectron/dotfiles](https://github.com/0xelectron/dotfiles)
 * [1heart/dotfiles](https://github.com/1heart/dotfiles)
-* [3wille/dotfiles_desktop](https://github.com/3wille/dotfiles_desktop)
+* [3wille/dotfiles](https://github.com/3wille/dotfiles)
 * [4U6U57/dotfiles](https://github.com/4U6U57/dotfiles)
 * [4ndr345/dotfiles](https://github.com/4ndr345/dotfiles)
 * [5G6LqN/dotfiles](https://github.com/5G6LqN/dotfiles)
