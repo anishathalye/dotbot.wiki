@@ -9,6 +9,7 @@
 | [env](https://github.com/qobilidop/dotbot-env) | Set environment variables during the installation process |
 | [yaourt](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with yaourt (Arch) |
 | [pacaur](https://github.com/ajlende/dotbot-pacaur) | Install and upgrade pacman and AUR packages with pacaur |
+| [yay](https://github.com/oxson/dotbot-yay) | Install packages with yay (Arch) |
 | [pip](https://github.com/sobolevn/dotbot-pip) | Install pip and pipsi dependencies |
 | [xbps](https://github.com/m-wynn/dotbot-xbps) | Install and upgrade packages with xbps (Void Linux) |
 | [rust](https://github.com/alexcormier/dotbot-rust) | Install Rust, rustup components, and other Rust software using Cargo |
