@@ -6,6 +6,7 @@
 | [asdf](https://github.com/sobolevn/dotbot-asdf) | Install asdf plugins |
 | [brew](https://github.com/d12frosted/dotbot-brew) | Install brew and caskroom packages + brewfile support |
 | [brewfile](https://github.com/sobolevn/dotbot-brewfile) | Install brew dependencies, bundle style |
+| [quicklisp](https://gitlab.com/RoGryza/dotbot-quicklisp)
 | [yaourt](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with yaourt (Arch) |
 | [pacaur](https://github.com/ajlende/dotbot-pacaur) | Install and upgrade pacman and AUR packages with pacaur |
 | [yay](https://github.com/oxson/dotbot-yay) | Install packages with yay (Arch) |
