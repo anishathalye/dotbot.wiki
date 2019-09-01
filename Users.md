@@ -128,7 +128,7 @@ The list is in alphabetical order.
 * [QuantumGhost/dotfiles](https://github.com/QuantumGhost/dotfiles)
 * [Quexint/dotfiles](https://github.com/Quexint/dotfiles)
 * [RAldrich/dotfiles](https://github.com/RAldrich/dotfiles)
-* [Ryanb8](https://github.com/ryanb8/dotfiles)
+* [Ryanb8/dotfiles](https://github.com/ryanb8/dotfiles)
 * [Retzudo/dotfiles](https://github.com/Retzudo/dotfiles)
 * [RingMan/dotfiles](https://github.com/RingMan/dotfiles)
 * [RobFreiburger/dotfiles](https://github.com/RobFreiburger/dotfiles)
