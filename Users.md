@@ -145,6 +145,7 @@ The list is in alphabetical order.
 * [SethBarberee/dotfiles](https://github.com/SethBarberee/dotfiles)
 * [ShengYun/dotfiles](https://github.com/ShengYun/dotfiles)
 * [SherabWangchuk/anuwish_dotfiles](https://github.com/SherabWangchuk/anuwish_dotfiles)
+* [Sigfriedcub1990/dotfiles](https://github.com/sigfriedcub1990/dotfiles)
 * [SliinQ/dotfiles](https://github.com/SliinQ/dotfiles)
 * [Slowbad/dotfiles](https://github.com/Slowbad/dotfiles)
 * [Snorflake/dotfiles](https://github.com/Snorflake/dotfiles)
