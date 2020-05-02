@@ -2,6 +2,7 @@
 
 | Plugin | Description |
 |--------|-------------|
+| [apt](https://github.com/bryant1410/dotbot-apt) | Instal APT packages |
 | [apt-get](https://github.com/rubenvereecken/dotbot-apt-get) | Install and upgrade apt-get packages |
 | [asdf](https://github.com/sobolevn/dotbot-asdf) | Install asdf plugins |
 | [brew](https://github.com/d12frosted/dotbot-brew) | Install brew and caskroom packages + brewfile support |
