@@ -1049,6 +1049,7 @@ The list is in alphabetical order.
 * [scottwillmoore/dotfiles](https://github.com/scottwillmoore/dotfiles)
 * [screamish/.dotfiles](https://github.com/screamish/.dotfiles)
 * [scroyall/dotfiles](https://github.com/scroyall/dotfiles)
+* [sdaitzman/dots](https://github.com/sdaitzman/dots)
 * [seanniu93/dotfiles](https://github.com/seanniu93/dotfiles)
 * [seanorama/dotfiles](https://github.com/seanorama/dotfiles)
 * [seanwash/dotfiles](https://github.com/seanwash/dotfiles)
