@@ -158,6 +158,7 @@ The list is in alphabetical order.
 * [Stas-Ghost/dotfiles](https://github.com/Stas-Ghost/dotfiles)
 * [Stolas/dot-files](https://github.com/Stolas/dot-files)
 * [Stunkymonkey/dotfiles](https://github.com/Stunkymonkey/dotfiles)
+* [szaffarano/dotfiles](https://github.com/szaffarano/dotfiles)
 * [Tamrin007/dotfiles](https://github.com/Tamrin007/dotfiles)
 * [TauZero/dotfiles](https://github.com/TauZero/dotfiles)
 * [ThaiWood/dotfiles](https://github.com/ThaiWood/dotfiles)
