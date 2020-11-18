@@ -24,3 +24,7 @@
 | [yaourt](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with yaourt (Arch) |
 | [yay](https://github.com/oxson/dotbot-yay) | Install packages with yay (Arch) |
 | [yum](https://gitlab.com/flyingchipmunk/dotbot-yum) | Install and update yum packages |
+| [sudo](https://github.com/DrDynamic/dotbot-sudo) | Run other directives as root |
+| [git](https://github.com/DrDynamic/dotbot-git) | Clone and pull git repositories |
+| [flatpak](https://github.com/DrDynamic/dotbot-flatpak) | Install flatpak packages |
+| [snap](https://github.com/DrDynamic/dotbot-snap) | Install snap packages | 
