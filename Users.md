@@ -628,7 +628,6 @@ The list is in alphabetical order.
 * [jaredmcateer/.files](https://github.com/jaredmcateer/.files)
 * [jaredmichaelsmith/dotfiles](https://github.com/jaredmichaelsmith/dotfiles)
 * [jaredthecoder/dotfiles](https://github.com/jaredthecoder/dotfiles)
-* [jarrodldavis/dotfiles](https://github.com/jarrodldavis/dotfiles)
 * [jason-neal/dotfiles](https://github.com/jason-neal/dotfiles)
 * [jasoncyu/.dotfiles](https://github.com/jasoncyu/.dotfiles)
 * [jasondibenedetto/dotfiles](https://github.com/jasondibenedetto/dotfiles)
