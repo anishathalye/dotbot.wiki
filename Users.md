@@ -1191,6 +1191,7 @@ The list is in alphabetical order.
 * [vbfischer/dotfiles](https://github.com/vbfischer/dotfiles)
 * [vboginskey/dotfiles](https://github.com/vboginskey/dotfiles)
 * [vbrandl/dotfiles](https://github.com/vbrandl/dotfiles)
+* [vbriand/dotfiles](https://github.com/vbriand/dotfiles)
 * [vieko/dotfiles](https://github.com/vieko/dotfiles)
 * [vinceJM/dotfiles](https://github.com/vinceJM/dotfiles)
 * [vincentmac/dotfiles](https://github.com/vincentmac/dotfiles)
