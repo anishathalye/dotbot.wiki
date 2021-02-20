@@ -14,6 +14,7 @@
 | [ghq](https://github.com/klane/dotbot-ghq) | Clone remote repositories with [ghq](https://github.com/motemen/ghq) |
 | [go](https://github.com/delicb/dotbot-golang) | Install and update GoLang packages |
 | [pacaur](https://github.com/ajlende/dotbot-pacaur) | Install and upgrade pacman and AUR packages with pacaur |
+| [paru](https://github.com/michaelray27/dotbot-paru) | Install packages with paru (Arch Linux)  |
 | [pip](https://github.com/sobolevn/dotbot-pip) | Install pip dependencies with pipx |
 | [quicklisp](https://gitlab.com/RoGryza/dotbot-quicklisp) | Install quicklisp packages |
 | [rust](https://github.com/alexcormier/dotbot-rust) | Install Rust, rustup components, and other Rust software using Cargo |
