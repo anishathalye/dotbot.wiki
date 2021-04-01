@@ -46,6 +46,7 @@ The list is in alphabetical order.
 * [DinoRatcliffe/dotfiles](https://github.com/DinoRatcliffe/dotfiles)
 * [Djuuu/dotfiles](https://github.com/Djuuu/dotfiles)
 * [DuncanKeith/dotfiles](https://github.com/DuncanKeith/dotfiles)
+* [ecarlson94/dotfiles](https://github.com/ecarlson94/dotfiles)
 * [Emberwalker/dotfiles](https://github.com/Emberwalker/dotfiles)
 * [Emberwalker/dotfiles_local](https://github.com/Emberwalker/dotfiles_local)
 * [EmilGedda/dotfiles](https://github.com/EmilGedda/dotfiles)
