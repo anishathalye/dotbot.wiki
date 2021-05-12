@@ -51,6 +51,8 @@ The list is in alphabetical order.
 * [Emberwalker/dotfiles_local](https://github.com/Emberwalker/dotfiles_local)
 * [EmilGedda/dotfiles](https://github.com/EmilGedda/dotfiles)
 * [EmmaEwert/dotvim](https://github.com/EmmaEwert/dotvim)
+* [etkeys/dotfiles-common](https://github.com/etkeys/dotfiles-common)
+* [etkeys/dotfiles-local](https://github.com/etkeys/dotfiles-local)
 * [Er-c/dotfiles](https://github.com/Er-c/dotfiles)
 * [FatBoyXPC/dotfiles](https://github.com/FatBoyXPC/dotfiles)
 * [FernandoBasso/dotfiles](https://github.com/FernandoBasso/dotfiles)
