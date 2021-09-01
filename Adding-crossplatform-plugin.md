@@ -31,3 +31,4 @@
 | [git](https://github.com/DrDynamic/dotbot-git) | Clone and pull git repositories |
 | [flatpak](https://github.com/DrDynamic/dotbot-flatpak) | Install flatpak packages |
 | [snap](https://github.com/DrDynamic/dotbot-snap) | Install snap packages | 
+| [crossplatform](https://github.com/msdrigg/dotbot-crossplatform) | Additional crossplatform support | 
