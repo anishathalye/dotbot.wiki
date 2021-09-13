@@ -34,3 +34,4 @@
 | [flatpak](https://github.com/DrDynamic/dotbot-flatpak) | Install flatpak packages |
 | [snap](https://github.com/DrDynamic/dotbot-snap) | Install snap packages | 
 | [crossplatform](https://github.com/msdrigg/dotbot-crossplatform) | Additional crossplatform support | 
+| [pamac](https://github.com/skwinnik/dotbot-pamac) | Install pamac packages | 
