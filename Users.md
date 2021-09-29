@@ -497,6 +497,8 @@ The list is in alphabetical order.
 * [enguerran/dotfiles](https://github.com/enguerran/dotfiles)
 * [enricorufnak/dotfiles](https://github.com/enricorufnak/dotfiles)
 * [ephes/dotfiles](https://github.com/ephes/dotfiles)
+* [ecarlson94/dotfiles](https://github.com/ecarlson94/dotfiles)
+* [ecarlson94/userspace](https://github.com/ecarlson94/userspace)
 * [erikthered/dotfiles](https://github.com/erikthered/dotfiles)
 * [erizocosmico/dotfiles](https://github.com/erizocosmico/dotfiles)
 * [errebenito/dotfiles](https://github.com/errebenito/dotfiles)
