@@ -15,6 +15,7 @@
 | [ghe](https://github.com/fundor333/dotbot-gh-extension) | GH extension manager for DotBot |
 | [ghq](https://github.com/klane/dotbot-ghq) | Clone remote repositories with [ghq](https://github.com/motemen/ghq) |
 | [go](https://github.com/delicb/dotbot-golang) | Install and update GoLang packages |
+| [ifarch](https://github.com/ryansch/dotbot-ifarch) | Conditional execution of dotbot directives based on the local architecture |
 | [ifplatform](https://github.com/ssbanerje/dotbot-ifplatform) | Conditionally execute dotbot directives based on the system distribution |
 | [pacaur](https://github.com/ajlende/dotbot-pacaur) | Install and upgrade pacman and AUR packages with pacaur |
 | [paru](https://github.com/michaelray27/dotbot-paru) | Install packages with paru (Arch Linux)  |
