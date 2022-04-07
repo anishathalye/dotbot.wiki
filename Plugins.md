@@ -37,3 +37,4 @@
 | [flatpak](https://github.com/DrDynamic/dotbot-flatpak) | Install flatpak packages |
 | [snap](https://github.com/DrDynamic/dotbot-snap) | Install snap packages | 
 | [crossplatform](https://github.com/msdrigg/dotbot-crossplatform) | Additional crossplatform support | 
+| [quark](https://github.com/madskjeldgaard/dotbot-quark) | Install SuperCollider packages (Quarks) |
