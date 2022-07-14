@@ -2,6 +2,7 @@ Welcome to the Dotbot wiki! The plan with the wiki is to have a bunch of user-co
 
 So far, we have:
 
+* [Windows releases](https://tracker.iplocation.net/iohb/)
 * [[Tutorials]]
 * [[Tips and Tricks]]
 * [[Plugins]]
