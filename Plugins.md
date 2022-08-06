@@ -39,3 +39,4 @@
 | [yaourt](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with yaourt (Arch) |
 | [yay](https://github.com/oxson/dotbot-yay) | Install packages with yay (Arch) |
 | [yum](https://gitlab.com/flyingchipmunk/dotbot-yum) | Install and update yum packages |
+| [ed](https://github.com/wonderbeyond/dotbot-ed) | Ensure expected lines in a file |
