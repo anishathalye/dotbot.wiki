@@ -16,6 +16,7 @@
 | [duti](https://github.com/andrejreznik/dotbot-duti) | Instant customization of file associations (macOS) |
 | [eopkg](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with eopkg (Solus) |
 | [flatpak](https://github.com/DrDynamic/dotbot-flatpak) | Install flatpak packages |
+| [firefox](https://github.com/kurtmckee/dotbot-firefox) | Configure your Firefox profile(s) |
 | [ghe](https://github.com/fundor333/dotbot-gh-extension) | GH extension manager for DotBot |
 | [ghq](https://github.com/klane/dotbot-ghq) | Clone remote repositories with [ghq](https://github.com/motemen/ghq) |
 | [git](https://github.com/DrDynamic/dotbot-git) | Clone and pull git repositories |
