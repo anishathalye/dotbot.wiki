@@ -34,6 +34,7 @@
 | [quark](https://github.com/madskjeldgaard/dotbot-quark) | Install SuperCollider packages (Quarks) |
 | [quicklisp](https://gitlab.com/RoGryza/dotbot-quicklisp) | Install quicklisp packages |
 | [rust](https://github.com/alexcormier/dotbot-rust) | Install Rust, rustup components, and other Rust software using Cargo |
+| [scoop](https://github.com/JamJar00/dotbot-scoop) | Install [scoop](https://scoop.sh/) packages |
 | [snap](https://github.com/DrDynamic/dotbot-snap) | Install snap packages | 
 | [stow](https://github.com/timbedard/dotbot-stow) | Link files and directories with [GNU Stow](https://www.gnu.org/software/stow/) |
 | [sudo](https://github.com/DrDynamic/dotbot-sudo) | Run other directives as root |
