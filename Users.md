@@ -1168,6 +1168,7 @@ The list is in alphabetical order.
 * [toffan/dotfiles](https://github.com/toffan/dotfiles)
 * [tomdale/dotfiles](https://github.com/tomdale/dotfiles)
 * [tommy-dk/dotfiles](https://github.com/tommy-dk/dotfiles)
+* [tomodachi94/dotfiles](https://github.com/tomodachi94/dotfiles)
 * [tompauwaert/dotfiles](https://github.com/tompauwaert/dotfiles)
 * [tonyfeung/dotfiles](https://github.com/tonyfeung/dotfiles)
 * [trams/dotfiles](https://github.com/trams/dotfiles)
