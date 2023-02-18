@@ -128,7 +128,6 @@ The list is in alphabetical order.
 * [PlasticBliss/dotfiles](https://github.com/PlasticBliss/dotfiles)
 * [Ploppz/dotfiles](https://github.com/Ploppz/dotfiles)
 * [ProfeC/dotfiles](https://github.com/ProfeC/dotfiles)
-* [PurpleFez/dotfiles](https://github.com/PurpleFez/dotfiles)
 * [QuantumGhost/dotfiles](https://github.com/QuantumGhost/dotfiles)
 * [Quexint/dotfiles](https://github.com/Quexint/dotfiles)
 * [RAldrich/dotfiles](https://github.com/RAldrich/dotfiles)
