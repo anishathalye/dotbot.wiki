@@ -26,6 +26,7 @@
 | [ifarch](https://github.com/ryansch/dotbot-ifarch) | Conditional execution of dotbot directives based on the local architecture |
 | [ifplatform](https://github.com/ssbanerje/dotbot-ifplatform) | Conditionally execute dotbot directives based on the system distribution |
 | [include](https://gitlab.com/gnfzdz/dotbot-include/)| Include dotbot directives from another file |
+| [librewolf](https://gitlab.com/paulbecker/dotbot_plugin_librewolf) | Configure your Librewolf profile(s) |
 | [omnipkg](https://github.com/Code-Maniac/dotbot-omnipkg)| Install and upgrade apt-get, pacman, dnf and brew packages |
 | [pacaur](https://github.com/ajlende/dotbot-pacaur) | Install and upgrade pacman and AUR packages with pacaur |
 | [pamac](https://github.com/skwinnik/dotbot-pamac) | Install pamac packages | 
@@ -46,3 +47,4 @@
 | [yay](https://github.com/oxson/dotbot-yay) | Install packages with yay (Arch) |
 | [yum](https://gitlab.com/flyingchipmunk/dotbot-yum) | Install and update yum packages |
 | [ed](https://github.com/wonderbeyond/dotbot-ed) | Ensure expected lines in a file |
+| [zypper](https://gitlab.com/paulbecker/dotbot_plugin_zypper) | Install packages and repos with zypper (open/suse) |
