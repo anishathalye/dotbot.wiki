@@ -3,4 +3,3 @@
 - [Bootstrap your Dotfiles with dotbot](https://www.elliotdenolf.com/posts/bootstrap-your-dotfiles-with-dotbot): a short blog post on getting started with Dotbot
 - [Managing dotfiles and ZSH with dotbot and antigen](https://josnun.github.io/posts/managing-dotfiles-and-zsh-with-dotbot-and-antigen/): an introduction to Dotbot and Antigen
 - [My Overkill Dotfiles Configuration (Featuring Automated Install and Test Pipelines)](https://az.rip/informational/2019/01/13/dotfiles.html)
-- [Bring Your Own Userspace](https://github.com/ecarlson94/dotbot-template/wiki/Bring-Your-Own-Userspace-(BYOU)): Containerized Development Environment
