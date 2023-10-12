@@ -12,7 +12,7 @@ See [here](https://github.com/anishathalye/dotbot/pull/11#issuecomment-73082152)
 
 ### More advanced setup
 
-If you want to install programs independently from a general configuration file, the following setup might be for you. An advanced quickstart can be found at the [ecarlson94/dotbot-template Wiki](https://github.com/ecarlson94/dotbot-template/wiki/Dotfiles-Repository).
+If you want to install programs independently from a general configuration file, the following setup might be for you. An advanced quickstart can be found at the [ecarlson94/dotbot-template Wiki](https://github.com/ecarlson94/dotbot-template/wiki).
 
 #### Configurations
 Write a configuration file for each program and put them together in a directory:
