@@ -2,7 +2,6 @@
 
 - [How can I have different groups of tasks for different hosts with different configurations?](#how-can-i-have-different-groups-of-tasks-for-different-hosts-with-different-configurations)
 - [Automatically install or update dotfiles when ssh'ing into a remote machine (or: let my dotfiles follow me)](#automatically-install-or-update-dotfiles-when-sshing-into-a-remote-machine-or-let-my-dotfiles-follow-me)
-- [Bring Your Own Userspace (BYOU)](#bring-your-own-userspace-byou)
 - [Automatically update your Dotbot config file when you add files in Git](#automatically-update-your-dotbot-config-file-when-you-add-files-in-git)
 
 ## How can I have different groups of tasks for different hosts with different configurations?
