@@ -28,6 +28,7 @@ The list is in alphabetical order.
 * [BinaryTENSHi/dotfiles](https://github.com/BinaryTENSHi/dotfiles)
 * [BobWhitelock/dotfiles](https://github.com/BobWhitelock/dotfiles)
 * [C-Hipple/dotfiles](https://github.com/C-Hipple/dotfiles)
+* [CalaW/dotfiles](https://github.com/CalaW/dotfiles)
 * [CJTozer/dotfiles](https://github.com/CJTozer/dotfiles)
 * [CKing/dotfiles](https://github.com/CKing/dotfiles)
 * [ChrisPWill/dotfiles](https://github.com/ChrisPWill/dotfiles)
