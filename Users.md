@@ -1189,6 +1189,7 @@ The list is in alphabetical order.
 * [underspirit/dotfiles](https://github.com/underspirit/dotfiles)
 * [underyx/dotfiles](https://github.com/underyx/dotfiles)
 * [unjust/dotfiles](https://github.com/unjust/dotfiles)
+* [unrealapex/dotfiles](https://github.com/unrealapex/dotfiles)
 * [vahlkar/dotfiles](https://github.com/vahlkar/dotfiles)
 * [vasilish/dotfiles](https://github.com/vasilish/dotfiles)
 * [vaughanj10/dotfiles](https://github.com/vaughanj10/dotfiles)
