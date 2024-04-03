@@ -13,7 +13,6 @@
 | [crontab-dotbot](https://github.com/fundor333/crontab-dotbot)| Manage _[crontab](https://linux.die.net/man/1/crontab)_ with Dotbot|
 | [crontab](https://github.com/codekansas/dotbot-crontab) | Dotbot interface for [python-crontab](https://pypi.org/project/python-crontab/) |
 | [crossplatform](https://github.com/msdrigg/dotbot-crossplatform) | Additional crossplatform support | 
-| [dnf](https://github.com/rbrauner/dotbot-dnf) | Install and update dnf packages |
 | [duti](https://github.com/andrejreznik/dotbot-duti) | Instant customization of file associations (macOS) |
 | [eopkg](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with eopkg (Solus) |
 | [flatpak](https://github.com/DrDynamic/dotbot-flatpak) | Install flatpak packages |
