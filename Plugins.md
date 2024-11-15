@@ -41,6 +41,7 @@
 | [rust](https://github.com/alexcormier/dotbot-rust) | Install Rust, rustup components, and other Rust software using Cargo |
 | [scoop](https://github.com/JamJar00/dotbot-scoop) | Install [scoop](https://scoop.sh/) packages |
 | [snap](https://github.com/DrDynamic/dotbot-snap) | Install snap packages | 
+| [sops](https://github.com/elogiclab/dotbot-sops) | Allows you to decrypt files previously encrypted with sops | 
 | [stow](https://github.com/timbedard/dotbot-stow) | Link files and directories with [GNU Stow](https://www.gnu.org/software/stow/) |
 | [sudo](https://github.com/DrDynamic/dotbot-sudo) | Run other directives as root |
 | [sync](https://github.com/j1r1k/dotbot-sync) | Synchronize files using rsync, optionally amending file permissions |
