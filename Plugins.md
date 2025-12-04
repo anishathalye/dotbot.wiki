@@ -15,6 +15,7 @@
 | [crossplatform](https://github.com/msdrigg/dotbot-crossplatform) | Additional crossplatform support | 
 | [dnf](https://github.com/rbrauner/dotbot-dnf) | Install and update dnf packages |
 | [duti](https://github.com/andrejreznik/dotbot-duti) | Instant customization of file associations (macOS) |
+| [ed](https://github.com/wonderbeyond/dotbot-ed) | Ensure expected lines in a file |
 | [eopkg](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with eopkg (Solus) |
 | [flatpak](https://github.com/DrDynamic/dotbot-flatpak) | Install flatpak packages |
 | [firefox](https://github.com/kurtmckee/dotbot-firefox) | Configure your Firefox profile(s) |
@@ -51,8 +52,8 @@
 | [windows](https://github.com/kurtmckee/dotbot-windows) | Configure Windows using dotbot |
 | [winget](https://github.com/zknx/dotbot-winget) | Install winget packages |
 | [xbps](https://github.com/m-wynn/dotbot-xbps) | Install and upgrade packages with xbps (Void Linux) |
+| [xi](https://github.com/oSoWoSo/dotbot-xi) | Install and upgrade packages with xi (Void Linux) |
 | [yaourt](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with yaourt (Arch) |
 | [yay](https://github.com/oxson/dotbot-yay) | Install packages with yay (Arch) |
 | [yum](https://gitlab.com/flyingchipmunk/dotbot-yum) | Install and update yum packages |
-| [ed](https://github.com/wonderbeyond/dotbot-ed) | Ensure expected lines in a file |
 | [zypper](https://gitlab.com/paulbecker/dotbot_plugin_zypper) | Install packages and repos with zypper (open/suse) |
