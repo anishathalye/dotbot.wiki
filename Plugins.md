@@ -2,6 +2,7 @@
 
 | Plugin | Description |
 |--------|-------------|
+| [age](https://github.com/fcatuhe/dotbot-age) | Decrypt age-encrypted secrets and render templates |
 | [apt-get](https://github.com/rubenvereecken/dotbot-apt-get) | Install and upgrade apt-get packages |
 | [apt](https://github.com/bryant1410/dotbot-apt) | Install APT packages |
 | [aptget](https://github.com/alegsan/dotbot-aptget.git) | Install and upgrade apt-get packages (with some love to `apt` python module) |
