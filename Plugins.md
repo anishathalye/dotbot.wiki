@@ -34,6 +34,7 @@
 | [librewolf](https://gitlab.com/paulbecker/dotbot_plugin_librewolf) | Configure your Librewolf profile(s) |
 | [nixenv](https://github.com/DanTheMinotaur/dotbot-nix-env) | Install packages using nix-env |
 | [omnipkg](https://github.com/Code-Maniac/dotbot-omnipkg)| Install and upgrade apt-get, pacman, dnf and brew packages |
+| [unipkg](https://github.com/smitropoulos/dotbot-unipkg) | A Dotbot plugin to streamline package management across distributions (pacman, apt-get, brew, dnf, zypper) |
 | [pacaur](https://github.com/ajlende/dotbot-pacaur) | Install and upgrade pacman and AUR packages with pacaur |
 | [pamac](https://github.com/skwinnik/dotbot-pamac) | Install pamac packages | 
 | [paru](https://github.com/michaelray27/dotbot-paru) | Install packages with paru (Arch Linux)  |
