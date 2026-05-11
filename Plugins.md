@@ -34,6 +34,7 @@
 | [includes](https://github.com/vanduc2514/dotbot-includes/)| Include other dotbot configuration files |
 | [jsonnet](https://github.com/s0cks/dotbot-jsonnet)| Render configuration files from Jsonnet. |
 | [librewolf](https://gitlab.com/paulbecker/dotbot_plugin_librewolf) | Configure your Librewolf profile(s) |
+| [mise](https://github.com/s0cks/dotbot-mise) | Setup your development environment w/ [mise](https://mise.jdx.dev/). |
 | [nixenv](https://github.com/DanTheMinotaur/dotbot-nix-env) | Install packages using nix-env |
 | [omnipkg](https://github.com/Code-Maniac/dotbot-omnipkg)| Install and upgrade apt-get, pacman, dnf and brew packages |
 | [unipkg](https://github.com/smitropoulos/dotbot-unipkg) | Streamline package management across distributions (pacman, apt-get, brew, dnf, zypper) |
