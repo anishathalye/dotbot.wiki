@@ -18,6 +18,7 @@
 | [duti](https://github.com/andrejreznik/dotbot-duti) | Instant customization of file associations (macOS) |
 | [ed](https://github.com/wonderbeyond/dotbot-ed) | Ensure expected lines in a file |
 | [eopkg](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with eopkg (Solus) |
+| [eget](https://github.com/s0cks/dotbot-eget) | Install packages using [eget](https://github.com/zyedidia/eget). |
 | [flatpak](https://github.com/DrDynamic/dotbot-flatpak) | Install flatpak packages |
 | [firefox](https://github.com/kurtmckee/dotbot-firefox) | Configure your Firefox profile(s) |
 | [ghe](https://github.com/fundor333/dotbot-gh-extension) | GH extension manager for DotBot |
