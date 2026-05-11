@@ -58,6 +58,7 @@
 | [winget](https://github.com/zknx/dotbot-winget) | Install winget packages |
 | [xbps](https://github.com/m-wynn/dotbot-xbps) | Install and upgrade packages with xbps (Void Linux) |
 | [xi](https://github.com/oSoWoSo/dotbot-xi) | Install and upgrade packages with xi (Void Linux) |
+| [ya](https://github.com/s0cks/dotbot-ya) | Install [Yazi](https://yazi-rs.github.io/) packages. |
 | [yaourt](https://github.com/niklas-heer/dotbot-yaourt) | Install packages with yaourt (Arch) |
 | [yay](https://github.com/oxson/dotbot-yay) | Install packages with yay (Arch) |
 | [yum](https://gitlab.com/flyingchipmunk/dotbot-yum) | Install and update yum packages |
