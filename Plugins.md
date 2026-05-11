@@ -51,6 +51,7 @@
 | [stow](https://github.com/timbedard/dotbot-stow) | Link files and directories with [GNU Stow](https://www.gnu.org/software/stow/) |
 | [sudo](https://github.com/DrDynamic/dotbot-sudo) | Run other directives as root |
 | [sync](https://github.com/j1r1k/dotbot-sync) | Synchronize files using rsync, optionally amending file permissions |
+| [tera](https://github.com/s0cks/dotbot-tera) | Run render file templates using [tera](https://github.com/chevdor/tera-cli). |
 | [template](https://github.com/ssbanerje/dotbot-template) | Template files using Jinja |
 | [vscode](https://github.com/hujianxin/dotbot-vscode) | Install, Uninstall, Sync extensions of Visual Studio Code |
 | [vscode](https://github.com/rbrauner/dotbot-vscode) | Install, Uninstall, Sync extensions of Visual Studio Code (fork) |
