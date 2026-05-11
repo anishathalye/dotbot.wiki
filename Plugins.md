@@ -54,6 +54,7 @@
 | [template](https://github.com/ssbanerje/dotbot-template) | Template files using Jinja |
 | [vscode](https://github.com/hujianxin/dotbot-vscode) | Install, Uninstall, Sync extensions of Visual Studio Code |
 | [vscode](https://github.com/rbrauner/dotbot-vscode) | Install, Uninstall, Sync extensions of Visual Studio Code (fork) |
+| [watchman](https://github.com/s0cks/dotbot-watchman) | Manage [Watchman](https://facebook.github.io/watchman/) file-watches. |
 | [windows](https://github.com/kurtmckee/dotbot-windows) | Configure Windows using dotbot |
 | [winget](https://github.com/zknx/dotbot-winget) | Install winget packages |
 | [xbps](https://github.com/m-wynn/dotbot-xbps) | Install and upgrade packages with xbps (Void Linux) |
