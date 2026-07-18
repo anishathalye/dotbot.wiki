@@ -32,6 +32,7 @@
 | [include](https://gitlab.com/gnfzdz/dotbot-include/)| Include dotbot directives from another file |
 | [includes](https://github.com/vanduc2514/dotbot-includes/)| Include other dotbot configuration files |
 | [jsonnet](https://github.com/s0cks/dotbot-jsonnet)| Render configuration files from Jsonnet. |
+| [krew](https://github.com/zoispag/dotbot-krew) | Install kubectl plugins with krew from a Krewfile |
 | [librewolf](https://gitlab.com/paulbecker/dotbot_plugin_librewolf) | Configure your Librewolf profile(s) |
 | [mise](https://github.com/s0cks/dotbot-mise) | Setup your development environment w/ [mise](https://mise.jdx.dev/). |
 | [nixenv](https://github.com/DanTheMinotaur/dotbot-nix-env) | Install packages using nix-env |
