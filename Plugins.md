@@ -35,6 +35,7 @@
 | [jsonnet](https://github.com/s0cks/dotbot-jsonnet)| Render configuration files from Jsonnet. |
 | [krew](https://github.com/zoispag/dotbot-krew) | Install kubectl plugins with krew from a Krewfile |
 | [librewolf](https://gitlab.com/paulbecker/dotbot_plugin_librewolf) | Configure your Librewolf profile(s) |
+| [macports](https://github.com/andrewmiskell/dotbot-macports) | Install MacPorts and ports (with variants and `port select`), from a list or a portfile |
 | [mise](https://github.com/s0cks/dotbot-mise) | Setup your development environment w/ [mise](https://mise.jdx.dev/). |
 | [nixenv](https://github.com/DanTheMinotaur/dotbot-nix-env) | Install packages using nix-env |
 | [omnipkg](https://github.com/Code-Maniac/dotbot-omnipkg)| Install and upgrade apt-get, pacman, dnf and brew packages |
@@ -43,6 +44,7 @@
 | [pamac](https://github.com/skwinnik/dotbot-pamac) | Install pamac packages | 
 | [paru](https://github.com/michaelray27/dotbot-paru) | Install packages with paru (Arch Linux)  |
 | [pip](https://github.com/sobolevn/dotbot-pip) | Install pip dependencies with pipx |
+| [pip](https://github.com/andrewmiskell/dotbot-pip) | Install pip packages and pipx apps, supporting injected packages (`ansible +ansible-lint`) |
 | [quark](https://github.com/madskjeldgaard/dotbot-quark) | Install SuperCollider packages (Quarks) |
 | [quicklisp](https://gitlab.com/RoGryza/dotbot-quicklisp) | Install quicklisp packages |
 | [rust](https://github.com/alexcormier/dotbot-rust) | Install Rust, rustup components, and other Rust software using Cargo |
